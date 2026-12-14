@@ -1,3 +1,9 @@
+> [!WARNING]
+> **Archived repository**
+>
+> This repository has been archived and is retained for historical reference only. Active development has moved to [ccl-libs/same](https://github.com/ccl-libs/same). Please use the organization repository for current development and updates.
+>
+<!-- mcc-archive-notice -->
 # same
 
 A lightweight, header-only compile-time type comparison utility for C++11 and later.
